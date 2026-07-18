@@ -1,0 +1,4 @@
+# Prevent direct access to PHP includes/config files from the browser.
+# Files here are only meant to be loaded via require/include from other scripts.
+Order Deny,Allow
+Deny from all
