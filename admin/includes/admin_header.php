@@ -1,6 +1,6 @@
 <?php
 // Admin panel shared head
-if (!isset($pageTitle)) { $pageTitle = "Admin Panel - StepStyle"; }
+if (!isset($pageTitle)) { $pageTitle = "Admin Panel - Stepvora"; }
 ?>
 <!DOCTYPE html>
 <html lang="en">
