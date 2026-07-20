@@ -6,7 +6,7 @@ $cartCount = isset($conn) ? getCartCount($conn) : 0;
 ?>
 <nav class="navbar navbar-expand-lg navbar-dark sticky-top main-navbar">
   <div class="container">
-    <a class="navbar-brand" href="<?php echo $basePath; ?>index.php">Step<span class="text-gold">Style</span></a>
+    <a class="navbar-brand" href="<?php echo $basePath; ?>index.php">Step<span class="text-gold">vora</span></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
       <span class="navbar-toggler-icon"></span>
     </button>
