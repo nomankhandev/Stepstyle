@@ -5,7 +5,7 @@ function navActive($file, $current) { return $file === $current ? 'active' : '';
 <div class="admin-sidebar-backdrop" id="adminSidebarBackdrop"></div>
 <div class="d-flex">
   <div class="admin-sidebar" id="adminSidebar" style="width:250px;">
-    <h4>Step<span class="text-gold">Style</span> <small class="d-block fs-6 text-muted">Admin Panel</small></h4>
+    <h4>Step<span class="text-gold">vora</span> <small class="d-block fs-6 text-muted">Admin Panel</small></h4>
     <a href="dashboard.php" class="<?php echo navActive('dashboard.php', $current); ?>"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
     <a href="products.php" class="<?php echo navActive('products.php', $current); ?>"><i class="bi bi-bag me-2"></i>Products</a>
     <a href="categories.php" class="<?php echo navActive('categories.php', $current); ?>"><i class="bi bi-tags me-2"></i>Categories</a>
