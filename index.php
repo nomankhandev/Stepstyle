@@ -1,7 +1,7 @@
 <?php
 require_once 'includes/db_connect.php';
 require_once 'includes/functions.php';
-$pageTitle = "StepStyle - Premium Shoes Store";
+$pageTitle = "Stepvora - Premium Shoes Store";
 $basePath = '';
 require_once 'includes/header.php';
 require_once 'includes/navbar.php';
@@ -49,12 +49,12 @@ function renderProductCard($p, $basePath = '') {
     <div class="row align-items-center">
       <div class="col-lg-6">
         <span class="text-gold fw-semibold text-uppercase small">New Season Collection</span>
-        <h1 class="my-3">Step Into <span class="text-gold">Style</span> &amp; Comfort</h1>
+        <h1 class="my-3">Step Into <span class="text-gold">style</span> &amp; Comfort</h1>
         <p>Discover premium sneakers, running shoes, formal wear and boots crafted for every step of your journey.</p>
         <a href="shop.php" class="btn btn-gold btn-lg mt-3 px-4">Shop Now <i class="bi bi-arrow-right"></i></a>
       </div>
       <div class="col-lg-6 text-center d-none d-lg-block">
-        <img src="images/hero-shoe.png" class="hero-img" alt="Featured Shoe" onerror="this.src='https://placehold.co/500x400/1b1b1b/c9a24b?text=StepStyle'">
+        <img src="images/c:\xampp\htdocs\stepstyle\images\hero-shoe.png" class="hero-img" alt="Featured Shoe" onerror="this.src='https://placehold.co/500x400/1b1b1b/c9a24b?text=Stepvora'">
       </div>
     </div>
   </div>

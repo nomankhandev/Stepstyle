@@ -3,7 +3,7 @@
   <div class="container py-5">
     <div class="row g-4">
       <div class="col-md-3">
-        <h4 class="footer-logo">Step<span class="text-gold">Style</span></h4>
+        <h4 class="footer-logo">Step<span class="text-gold">vora</span></h4>
         <p class="text-muted small">Premium footwear for every step of your journey. Quality, comfort and style — delivered to your door.</p>
         <div class="social-icons">
           <a href="#"><i class="bi bi-facebook"></i></a>
@@ -43,7 +43,7 @@
       </div>
     </div>
     <hr class="border-secondary">
-    <p class="text-center text-muted small mb-0">&copy; <?php echo date('Y'); ?> StepStyle Shoes Store. All rights reserved.</p>
+    <p class="text-center text-muted small mb-0">&copy; <?php echo date('Y'); ?> Stepvora Shoes Store. All rights reserved.</p>
   </div>
 </footer>
 
